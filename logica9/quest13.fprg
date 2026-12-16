@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="quest13"/>
+        <attribute name="authors" value="Aluno_Noite"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-15 08:53:20 "/>
+        <attribute name="created" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0xNTsiMDg6NDc6NDkgIjsyOTY2"/>
+        <attribute name="edited" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0xNTsiMDg6NTM6MjAgIjsxOzMwNjA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;Calculadora de soma de numeros pares, se voce digitar 3 numeros pares eu vou te dizer que voce digitou 3 numeros pares!&quot;" newline="True"/>
+            <declare name="n, p, i" type="Integer" array="False" size=""/>
+            <assign variable="p" expression="0"/>
+            <for variable="i" start="1" end="10" direction="inc" step="1">
+                <output expression="&quot;Diga um numero que eu digo quantos s&#227;o pares&quot;" newline="True"/>
+                <input variable="n"/>
+                <if expression="n%2==0">
+                    <then>
+                        <assign variable="p" expression="p+1"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+            <output expression="&quot;Dos numeros digitados, um total de &quot; &amp; p &amp; &quot; s&#227;o pares&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

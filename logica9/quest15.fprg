@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="quest15"/>
+        <attribute name="authors" value="Aluno_Noite"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-15 09:04:59 "/>
+        <attribute name="created" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0xNTsiMDg6NTg6NDYgIjsyOTY1"/>
+        <attribute name="edited" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0xNTsiMDk6MDQ6NTkgIjsxOzMwNjk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;Ol&#225; senhor(a). O nosso programa ira trabalhar da seguinte forma, voce tera 8 numeros para digitar, e no final o programa te dira qual desses numeros &#233; maior que 50&#55357;&#56396;!&quot;" newline="True"/>
+            <declare name="n, m, i" type="Integer" array="False" size=""/>
+            <assign variable="m" expression="0"/>
+            <for variable="i" start="1" end="8" direction="inc" step="1">
+                <output expression="&quot;Me informe um numero por gentileza(caso contrario o programa nao funciona&#55357;&#56397;)&quot;" newline="True"/>
+                <input variable="n"/>
+                <if expression="n&gt;50">
+                    <then>
+                        <assign variable="m" expression="m+1"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+            <output expression="&quot;Por que voce quer tanto saber qual numero &#233; maior que 50? Enfim dos numeros informados apenas &quot; &amp; m &amp; &quot; s&#227;o maiores que 50, agora eu pergunto, n&#227;o era mais facil contar na mao?&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

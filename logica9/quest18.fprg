@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="quest18"/>
+        <attribute name="authors" value="Aluno_Noite"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-15 09:31:44 "/>
+        <attribute name="created" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0xNTsiMDk6MjA6NDMgIjsyOTUy"/>
+        <attribute name="edited" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0xNTsiMDk6MzE6NDQgIjsxOzMwNjM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;Ol&#225;, obrigado por dar preferencia ao nosso programa, ele consiste em voce nos dizer se um numero &#233; primo ou n&#227;o&quot;" newline="True"/>
+            <declare name="n, d, i" type="Integer" array="False" size=""/>
+            <assign variable="d" expression="0"/>
+            <output expression="&quot;Dito isso nos diga um numero inteiro positivo&quot;" newline="True"/>
+            <input variable="n"/>
+            <for variable="i" start="1" end="n" direction="inc" step="1">
+                <if expression="n%i==0">
+                    <then>
+                        <assign variable="d" expression="d+1"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+            <if expression="d==2">
+                <then>
+                    <output expression="n &amp; &quot; &#232; um numero primo&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="n &amp; &quot; n&#227;o &#233; um numero primo&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

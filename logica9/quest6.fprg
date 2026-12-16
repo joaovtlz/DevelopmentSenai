@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="quest6"/>
+        <attribute name="authors" value="Aluno_Noite"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-15 07:33:41 "/>
+        <attribute name="created" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0xNTsiMDc6MDk6MjMgIjsyOTU1"/>
+        <attribute name="edited" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0xNTsiMDc6MzM6NDEgIjsxOzMwNjA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, m, p" type="Integer" array="False" size=""/>
+            <assign variable="n" expression="1"/>
+            <assign variable="m" expression="10"/>
+            <assign variable="p" expression="0"/>
+            <for variable="n" start="n" end="m" direction="inc" step="1">
+                <output expression="p &amp; &quot; + 1 = &quot; &amp; n" newline="True"/>
+                <assign variable="p" expression="p+1"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

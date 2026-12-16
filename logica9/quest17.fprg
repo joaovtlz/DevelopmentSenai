@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="quest17"/>
+        <attribute name="authors" value="Aluno_Noite"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-15 09:20:41 "/>
+        <attribute name="created" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0xNTsiMDk6MDg6MjIgIjsyOTU1"/>
+        <attribute name="edited" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0xNTsiMDk6MjA6NDEgIjsxOzMwNTg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;Explica&#231;&#227;o rapida, o programa funciona assim, voce digita um numero maior que 0, e eu te falo quais numeros s&#227;o divisiveis por ele, tipo o numero 4 que &#233; divisivel por 1,2,4&quot;" newline="True"/>
+            <declare name="n, i" type="Integer" array="False" size=""/>
+            <output expression="&quot;Dito isso me fala ai um numero qualquer&quot;" newline="True"/>
+            <input variable="n"/>
+            <for variable="i" start="1" end="n" direction="inc" step="1">
+                <if expression="n%i==0">
+                    <then>
+                        <output expression="i" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+            <output expression="&quot;Programa extremamente util&#55358;&#57057;!&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

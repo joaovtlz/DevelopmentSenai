@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="quest3"/>
+        <attribute name="authors" value="Aluno_Noite"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-15 07:08:34 "/>
+        <attribute name="created" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0xNTsiMDY6NDk6MzggIjsyOTY0"/>
+        <attribute name="edited" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0xNTsiMDc6MDg6MzQgIjsxOzMwNjQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, m" type="Integer" array="False" size=""/>
+            <assign variable="m" expression="1"/>
+            <output expression="&quot;Informe qualquer numero para que o robo otario conte em ordem crescente at&#233; o seu numero&quot;" newline="True"/>
+            <input variable="n"/>
+            <for variable="m" start="1" end="n" direction="inc" step="1">
+                <output expression="m" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

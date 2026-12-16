@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="quest14"/>
+        <attribute name="authors" value="Aluno_Noite"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-15 08:58:45 "/>
+        <attribute name="created" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0xNTsiMDg6NTQ6MzUgIjsyOTU5"/>
+        <attribute name="edited" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0xNTsiMDg6NTg6NDUgIjsxOzMwNzI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;Dessa vez este programa ira calcular todos os numeros positivos (maiores que 0) e lhe mostrar no final o resultado deles&quot;" newline="True"/>
+            <declare name="n, s, i" type="Integer" array="False" size=""/>
+            <assign variable="s" expression="0"/>
+            <for variable="i" start="1" end="6" direction="inc" step="1">
+                <output expression="&quot;Fala qualquer numero ai&quot;" newline="True"/>
+                <input variable="n"/>
+                <if expression="n&gt;0">
+                    <then>
+                        <assign variable="s" expression="s+n"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+            <output expression="&quot;A soma de todos os numeros positivos digitados por voce foi: &quot; &amp; s" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
