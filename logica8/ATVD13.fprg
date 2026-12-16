@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ATVD13"/>
+        <attribute name="authors" value="Aluno_Noite"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-08 07:18:22 "/>
+        <attribute name="created" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0wODsiMDc6MDg6MDggIjsyOTU5"/>
+        <attribute name="edited" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0wODsiMDc6MTg6MjIgIjsxOzMwNjQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="cont, num, quantMulti" type="Integer" array="False" size=""/>
+            <assign variable="cont" expression="1"/>
+            <assign variable="contMulti" expression="1"/>
+            <while expression="cont&lt;=15">
+                <output expression="&quot;Digite o &quot; &amp; cont &amp; &quot;&#186; n&#250;mero:&quot;" newline="True"/>
+                <input variable="num"/>
+                <if expression="numero % 4 == 0">
+                    <then>
+                        <assign variable="quantMulti" expression="quantMulti+1"/>
+                    </then>
+                    <else/>
+                </if>
+                <assign variable="cont" expression="cont+1"/>
+            </while>
+            <output expression="&quot;Total de n&#250;meros m&#250;ltiplos de 4 digitados: &quot; &amp; quantMulti" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

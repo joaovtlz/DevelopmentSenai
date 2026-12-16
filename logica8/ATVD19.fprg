@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ATVD19"/>
+        <attribute name="authors" value="Aluno_Noite"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-08 09:41:38 "/>
+        <attribute name="created" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0wODsiMDk6Mzc6MDggIjsyOTYz"/>
+        <attribute name="edited" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0wODsiMDk6NDE6MzggIjsxOzMwNjk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="sec, palp" type="Integer" array="False" size=""/>
+            <assign variable="sec" expression="42"/>
+            <output expression="&quot;Tente acertar o numero secreto!!!&quot;" newline="True"/>
+            <input variable="palp"/>
+            <while expression="palp!= sec">
+                <if expression="palp% 2== 0">
+                    <then>
+                        <output expression="&quot;O seu palpite &#233; PAR!!&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;O seu palpite &#233; IMPAR!!&quot;" newline="True"/>
+                    </else>
+                </if>
+                <if expression="palpite &lt; sec">
+                    <then>
+                        <output expression="&quot;Dica: O numero secreto &#233; MAIOR que &quot; &amp; palp" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Dica: O numero secreto &#233; MENOR que &quot; &amp; palp" newline="True"/>
+                    </else>
+                </if>
+                <output expression="&quot;Digite outro palpite!&quot;" newline="True"/>
+                <input variable="palp"/>
+            </while>
+            <output expression="&quot;VOCE ACERTOU!!!!!&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

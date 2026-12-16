@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="atvd18"/>
+        <attribute name="authors" value="Aluno_Noite"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-08 09:36:39 "/>
+        <attribute name="created" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0wODsiMDk6MzA6MjUgIjsyOTU1"/>
+        <attribute name="edited" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0wODsiMDk6MzY6MzkgIjsxOzMwNzQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="cont, num, ultNum" type="Integer" array="False" size=""/>
+            <assign variable="cont" expression="1"/>
+            <while expression="cont&lt;= 10">
+                <output expression="&quot;Digite o &quot; &amp; cont&amp; &quot;&#176; numero inteiro&quot;" newline="True"/>
+                <input variable="num"/>
+                <assign variable="ultNum" expression="num% 10"/>
+                <if expression="ultNum==0">
+                    <then>
+                        <output expression="&quot;O ultimo digito &#233; 0&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="ultNum==5">
+                            <then>
+                                <output expression="&quot;O ultimo numero &#233; 5&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <output expression="&quot;O &#250;ltimo numero &#233; outro valor (&quot; &amp; ultNum &amp; &quot;).&quot;" newline="True"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+                <assign variable="cont" expression="cont+1"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

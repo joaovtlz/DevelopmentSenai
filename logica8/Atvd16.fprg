@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Atvd16"/>
+        <attribute name="authors" value="Aluno_Noite"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-08 09:26:56 "/>
+        <attribute name="created" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0wODsiMDk6MjM6MzQgIjsyOTU3"/>
+        <attribute name="edited" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0wODsiMDk6MjY6NTYgIjsxOzMwNzI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="num, i, div" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite um numero inteiro positivo&quot;" newline="True"/>
+            <input variable="num"/>
+            <assign variable="i" expression="1"/>
+            <assign variable="div" expression="0"/>
+            <while expression="i&lt;= num">
+                <if expression="numero % i == 0">
+                    <then>
+                        <assign variable="div" expression="div+1"/>
+                    </then>
+                    <else/>
+                </if>
+                <assign variable="i" expression="i+1"/>
+            </while>
+            <if expression="divisores == 2">
+                <then>
+                    <output expression="numero &amp; &quot; &#233; um n&#250;mero PRIMO.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="numero &amp; &quot; N&#195;O &#233; um n&#250;mero PRIMO.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

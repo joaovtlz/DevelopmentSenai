@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="atvd12"/>
+        <attribute name="authors" value="Aluno_Noite"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-08 07:07:56 "/>
+        <attribute name="created" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0wODsiMDY6NTc6MTUgIjsyOTYw"/>
+        <attribute name="edited" value="QWx1bm9fTm9pdGU7RUJCMk4yNTY2MDE7MjAyNi0wOS0wODsiMDc6MDc6NTYgIjsxOzMwNjk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="lim, cont" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite o numero limite&quot;" newline="True"/>
+            <input variable="lim"/>
+            <assign variable="cont" expression="1"/>
+            <while expression="cont&lt;= lim">
+                <if expression="(cont % 3 == 0) and (cont % 5 == 0)">
+                    <then>
+                        <output expression="cont" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <assign variable="cont" expression="cont+1"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>
